@@ -1,3 +1,8 @@
-title: My Blog
-description: Welcome to my new blog.
-theme: minima
+title: Bayesian Linear Regression
+description: A blog post with a worked Bayesian linear regression example.
+url: https://payal101.github.io
+baseurl: ""
+markdown: kramdown
+permalink: /:title/
+exclude:
+  - README.md
