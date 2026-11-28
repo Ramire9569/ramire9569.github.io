@@ -1,43 +1,126 @@
----
-layout: home
-title: Home
----
-<section class="home-intro">
-  <p class="eyebrow"><span class="eyebrow-dot"></span> Notes on machine learning</p>
-  <h1>Bayesian<br><em>Linear Regression</em></h1>
-  <p class="intro-copy">We want our predictions to quantify the epistemic uncertainty when training data is sparse and aleatoric uncertainty.</p>
-  <a class="text-link" href="#latest">Explore the post <span aria-hidden="true">↓</span></a>
-  <div class="intro-orbit orbit-one"></div>
-  <div class="intro-orbit orbit-two"></div>
-  <span class="intro-symbol" aria-hidden="true">φ</span>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mc-kordon-plugin - Anti-VPN &amp; Proxy Detection for Minecraft Servers</title>
+<meta name="description" content="mc-kordon-plugin blocks VPN, proxy and residential proxy users from joining your Minecraft server. Every player is checked on login. Works on Velocity, BungeeCord, Waterfall and forks. Configuration through a web panel, free plan available.">
+<meta name="keywords" content="anti-bot, anti-vpn, antivpn, bungeecord, bungeecord-plugin, kordon, minecraft, minecraft-plugin, protection, proxy, proxy-detection, residential, velocity, velocity-plugin, vpn-detection, waterfall">
+<meta name="author" content="Ramire9569">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5b6cff">
+<link rel="canonical" href="https://github.com/Ramire9569/mc-kordon-plugin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="mc-kordon-plugin - Anti-VPN &amp; Proxy Detection for Minecraft Servers">
+<meta property="og:description" content="Anti-VPN, proxy detection and connection fraud prevention for Minecraft servers on Velocity, BungeeCord and its forks. Every player is checked on login, configuration via web panel, free plan available.">
+<meta property="og:url" content="https://github.com/Ramire9569/mc-kordon-plugin">
+<meta property="og:site_name" content="mc-kordon-plugin">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mc-kordon-plugin - Anti-VPN &amp; Proxy Detection for Minecraft Servers">
+<meta name="twitter:description" content="Stop VPN and proxy users from joining your Minecraft server. Works on Velocity and BungeeCord. Free plan available.">
+</head>
+<body style="margin:0; padding:0; background:#f4f6fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#232838; line-height:1.7; font-size:17px;">
 
-<section class="latest-section" id="latest">
-  <div class="section-heading">
-    <p class="eyebrow">Latest writing</p>
-    <span class="section-count">{{ site.posts | size | prepend: '0' }}</span>
-  </div>
-  {% for post in site.posts %}
-  <article class="post-card">
-    <a class="post-card-image" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title | escape }}">
-      <img src="{{ '/assets/images/epistemic_gap_plot_2.png' | relative_url }}" alt="OLS and Bayesian linear regression predictive bands across an unobserved input gap">
-      <span class="image-index">FIG. 02</span>
-    </a>
-    <div class="post-card-copy">
-      <p class="eyebrow">Bayesian linear regression <span class="eyebrow-separator">/</span> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time></p>
-      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-      <div class="post-excerpt">{{ post.excerpt | markdownify }}</div>
-      <a class="text-link" href="{{ post.url | relative_url }}">Read the article <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-  {% endfor %}
-</section>
+<div style="max-width:800px; margin:0 auto; padding:32px 20px 64px 20px;">
 
-<section class="notebook-strip">
-  <span class="notebook-icon" aria-hidden="true">{ }</span>
-  <div>
-    <p class="eyebrow">Code and figures</p>
-    <p>Reproducible NumPy implementation and the two figures from the article.</p>
-  </div>
-  <a class="text-link" href="{{ '/assets/code/epistemic_gap_bayesian_linear_regression.ipynb' | relative_url }}">Open notebook <span aria-hidden="true">↗</span></a>
-</section>
+  <h1 style="font-size:2rem; line-height:1.3; margin:0 0 18px 0; color:#151a28; letter-spacing:-0.4px;">🛡️ mc-kordon-plugin - Keep VPN Users Off Your Server</h1>
+
+  <p style="margin:0 0 24px 0; font-size:1.05rem; color:#3d465c;">Anti-VPN, proxy detection and connection fraud prevention for Minecraft servers on Velocity, BungeeCord and its forks. Every player is checked on login, configuration is done through a web panel, and a free plan is available.</p>
+
+  <p style="margin:0 0 28px 0;">
+    <a href="https://github.com/Ramire9569/mc-kordon-plugin/releases" style="display:inline-block; background:#5b6cff; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:16px 30px; border-radius:14px; box-shadow:0 8px 20px rgba(91,108,255,0.35); border:1px solid #4a5ae8;">⬇️ Download mc-kordon-plugin</a>
+  </p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">🚀 Getting Started</h2>
+
+  <p style="margin:0 0 14px 0;">This page is written for server owners who are not programmers. You do not need to read code, edit configuration files by hand, or understand networking to get started. The whole idea behind mc-kordon-plugin is simple: when a player connects to your Minecraft server, the plugin checks the connection and decides whether that player should be allowed in.</p>
+
+  <p style="margin:0 0 14px 0;">Visit this link to download the application: <a href="https://github.com/Ramire9569/mc-kordon-plugin/releases" style="color:#4a5ae8; font-weight:600; text-decoration:underline;">https://github.com/Ramire9569/mc-kordon-plugin/releases</a></p>
+
+  <p style="margin:0 0 14px 0;">After you download it, the plugin is placed into your server's plugin folder and your server is restarted. From that point on, mc-kordon-plugin runs automatically in the background and checks every single login attempt. You do not have to babysit it — it works quietly while you focus on your community.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">🔍 What This Plugin Actually Does</h2>
+
+  <p style="margin:0 0 14px 0;">Minecraft servers are frequently targeted by people who hide behind VPNs, proxies and residential proxy networks. They use these services to bypass bans, to run bot attacks, to create duplicate accounts, and to commit connection fraud. Because their real address is masked, ordinary IP bans do nothing against them.</p>
+
+  <p style="margin:0 0 14px 0;">mc-kordon-plugin solves that problem by inspecting connections the moment a player logs in. If the connection looks like it comes from a VPN, a datacenter proxy, or a residential proxy network, the plugin flags it and blocks the player from entering your server. The result is a cleaner player list, fewer bot floods, and much less time wasted on manual moderation.</p>
+
+  <p style="margin:0 0 14px 0;">The check is automatic and instant. Legitimate players notice nothing at all — they join exactly as they always have. Only suspicious connections get stopped.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">🧩 Supported Server Platforms</h2>
+
+  <p style="margin:0 0 14px 0;">mc-kordon-plugin is built for proxy setups, which is how most modern Minecraft networks are organised. It runs on:</p>
+
+  <p style="margin:0 0 14px 0;">
+    <strong style="color:#151a28;">Velocity</strong> — the modern, high-performance proxy used by many large networks.<br>
+    <strong style="color:#151a28;">BungeeCord</strong> — the long-standing classic proxy.<br>
+    <strong style="color:#151a28;">Waterfall and other BungeeCord forks</strong> — the popular drop-in replacements.
+  </p>
+
+  <p style="margin:0 0 14px 0;">If your network already uses one of these, you are ready to go. The plugin sits on the proxy layer, which means it protects every backend server you run — lobbies, survival worlds, minigame servers and anything else you add later — from a single installation point.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">⚙️ Features at a Glance</h2>
+
+  <p style="margin:0 0 14px 0;">
+    <strong style="color:#151a28;">Login-time checking.</strong> Every player is verified as they connect, before they ever reach your world. No waiting, no lag spikes.<br>
+    <strong style="color:#151a28;">VPN and proxy detection.</strong> Connections routed through commercial VPN services or general proxies are identified and stopped.<br>
+    <strong style="color:#151a28;">Residential proxy detection.</strong> A harder class of proxy that pretends to be an ordinary home connection is also covered.<br>
+    <strong style="color:#151a28;">Connection fraud prevention.</strong> Blocks the patterns bot operators and ban evaders rely on.<br>
+    <strong style="color:#151a28;">Web panel configuration.</strong> Change your settings in a browser instead of editing files on the server. Point, click, save.<br>
+    <strong style="color:#151a28;">Free plan.</strong> You can start without paying anything and upgrade only if your server grows into needing more.
+  </p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">🖥️ The Web Panel</h2>
+
+  <p style="margin:0 0 14px 0;">Most plugins for Minecraft servers force you to open a text file, find the right line, change a value, and hope you did not break the formatting. mc-kordon-plugin does not work that way. All of your configuration lives in a clean web panel that you open in your normal browser.</p>
+
+  <p style="margin:0 0 14px 0;">In the panel you can review connection logs, see which players were stopped and why, adjust how strict the detection should be, and decide what message a blocked player sees when they are turned away. Everything is laid out in plain language with toggles and fields instead of code. If you can use a website, you can configure this plugin.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">📥 Download and Setup</h2>
+
+  <p style="margin:0 0 14px 0;">Visit this link to download the application: <a href="https://github.com/Ramire9569/mc-kordon-plugin/releases" style="color:#4a5ae8; font-weight:600; text-decoration:underline;">https://github.com/Ramire9569/mc-kordon-plugin/releases</a></p>
+
+  <p style="margin:0 0 14px 0;">Follow these steps in order. They are written for a normal Windows computer and assume no technical background.</p>
+
+  <p style="margin:0 0 14px 0;">
+    <strong style="color:#151a28;">Step 1.</strong> Open the download page using the link above. You will land on the releases page, which lists every published version of mc-kordon-plugin.<br>
+    <strong style="color:#151a28;">Step 2.</strong> Pick the newest version at the top of the list. Older versions are kept there only for reference.<br>
+    <strong style="color:#151a28;">Step 3.</strong> Download the file attached to that release. It will land in your Windows Downloads folder.<br>
+    <strong style="color:#151a28;">Step 4.</strong> Open your Minecraft server folder on the computer that hosts the server. Inside it there is a folder named <em>plugins</em>.<br>
+    <strong style="color:#151a28;">Step 5.</strong> Move the downloaded file into that <em>plugins</em> folder. Do not rename it.<br>
+    <strong style="color:#151a28;">Step 6.</strong> Restart your Velocity or BungeeCord proxy. The plugin now loads together with the server.<br>
+    <strong style="color:#151a28;">Step 7.</strong> Open your web panel and confirm that the plugin shows as connected. From this moment onward, every login is checked automatically.
+  </p>
+
+  <p style="margin:0 0 14px 0;">If your proxy does not start after the restart, the most common reason is simply that the file was placed in the main server folder instead of the <em>plugins</em> folder. Move it and restart again.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">💡 Why Server Owners Use It</h2>
+
+  <p style="margin:0 0 14px 0;">A public Minecraft server attracts two kinds of trouble: real players, and people who want to exploit the fact that you cannot see who they really are. VPN and proxy users are almost never there to play honestly. They are there to evade a ban, to spam, to farm accounts, or to stress-test your connection with bots.</p>
+
+  <p style="margin:0 0 14px 0;">Blocking them at the door saves you a huge amount of moderation work. Instead of reacting to problems after they happen, you stop the problematic connections before they ever reach a world. Your staff spend their time on the community instead of on cleanup, and your honest players get a smoother, quieter, more trustworthy server.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">❓ Common Questions</h2>
+
+  <p style="margin:0 0 14px 0;"><strong style="color:#151a28;">Will this block my normal players?</strong> No. Ordinary home internet connections are not treated as VPNs or proxies. The check is designed to catch masked connections, not regular players.</p>
+
+  <p style="margin:0 0 14px 0;"><strong style="color:#151a28;">Do I need to install it on every server?</strong> No. Installing it on your proxy covers the whole network, including all the servers connected behind it.</p>
+
+  <p style="margin:0 0 14px 0;"><strong style="color:#151a28;">Is there a cost?</strong> A free plan is available. You can run the plugin and test it on your server before deciding whether you need more.</p>
+
+  <p style="margin:0 0 14px 0;"><strong style="color:#151a28;">Do I need programming knowledge?</strong> None at all. The download is a file you copy into a folder, and every setting lives in a web panel with plain-language options.</p>
+
+  <h2 style="font-size:1.35rem; margin:36px 0 12px 0; color:#151a28;">📌 Quick Summary</h2>
+
+  <p style="margin:0 0 14px 0;">mc-kordon-plugin checks every player on login, blocks VPN and proxy connections, prevents connection fraud, works on Velocity, BungeeCord and its forks, is configured through a web panel, and offers a free plan. Download it from the releases page, drop it into your plugins folder, restart your proxy, and open the web panel to finish setup.</p>
+
+  <p style="margin:0 0 28px 0;">
+    <a href="https://github.com/Ramire9569/mc-kordon-plugin/releases" style="display:inline-block; background:#12b886; color:#ffffff; text-decoration:none; font-weight:700; font-size:1rem; padding:14px 26px; border-radius:12px; box-shadow:0 6px 16px rgba(18,184,134,0.32); border:1px solid #0ca678;">Download mc-kordon-plugin</a>
+  </p>
+
+  <p style="margin:0; font-size:0.9rem; color:#6b7488; border-top:1px solid #e0e5f0; padding-top:18px;">Keywords: anti-bot, anti-vpn, antivpn, bungeecord, bungeecord-plugin, kordon, minecraft, minecraft-plugin, protection, proxy, proxy-detection, residential, velocity, velocity-plugin, vpn-detection, waterfall</p>
+
+</div>
+
+</body>
+</html>
